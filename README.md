@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/jp-cybertech-header.svg" alt="vimrc — identidade visual Cyber Tech" width="100%">
+</p>
+
 # Vimrc 2.0.0 — Vim nativo, sem plugins
 
 Configuração pessoal do Vim tradicional, com prioridade para Linux. O projeto usa Vimscript e recursos nativos do editor: não instala plugins, gerenciadores de plugins, LSPs ou extensões.
